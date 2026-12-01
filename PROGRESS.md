@@ -1,7 +1,7 @@
 # PROGRESS — Cookie Consent
 
-Updated: 2026-11-06 — Handoff before the assistant switches from Claude Code to GitHub
-Copilot. Setup scope shipped 2026-10-27 (issue #1, PR #2). No lesson code written since.
+Updated: 2026-11-06 — Modal CSS shipped through issue #3 and PR #4.
+On main, synced with origin/main. Next: the modal JavaScript lesson.
 
 ## Start here
 
@@ -34,18 +34,21 @@ state then a personalised message, and the close button becomes usable. Matches 
 
 - setup — git repo, GitHub repo, Vite, head metadata (doctype, lang, charset, viewport,
   title) — done
-- modal-css — the challenge comment in `index.css` under `.modal`: sit on top of the page,
-  centre horizontally and vertically, then `display: none` — uphill
+- modal-css — fixed positioning, centred with `inset: 0` and auto margins,
+  initially hidden with `display: none` — done
 - modal-js — `index.js` is empty. Reveal the modal after a delay, add the name/email form,
   handle submit with a loading state then a thanks message, enable the close button,
   accept/decline buttons — uphill (exact steps follow the scrim's lesson order)
 
-**Next unit of work:** modal-css. Start with `/github-flow` to open the issue and branch.
+**Next unit of work:** modal-js. Follow the next Scrimba lesson, starting with revealing
+the modal after a delay; use `/github-flow` to open its issue and branch.
 
 ## Standing items
 
 - Each lesson is published as issue → branch → commit → push → PR "Closes #N" → merge.
-  `/github-flow` prints the commands for the step you are on.
+  Consult `/github-flow` and inspect local Git plus GitHub issue/PR state before giving
+  only the remaining commands through merge and updating main. Skip full diff output.
+  The student runs commands unless explicitly asking the assistant to run them.
 - Verify visual changes with screenshots of the Vite site before and after.
 
 ## Backlog / Icebox
@@ -57,12 +60,13 @@ state then a personalised message, and the close button becomes usable. Matches 
 
 ## Blockers / risks
 
-- No screenshot of the Scrimba design yet. `docs/design/` holds only starter assets.
-  Screenshot the scrim's mini-browser into `docs/design/` before modal-css.
+- Design reference screenshot still outstanding; capture the scrim's mini-browser
+  into `docs/design/` for the next visual comparison.
+- Build validation failed because Vite was not installed (`vite: command not found`).
+  Restore dependencies before the next build or dev-server check.
+- Modal CSS was merged without before/after screenshots; visual verification remains.
 
 ## Decisions & findings
 
-- From 2026-11-08 the assistant is GitHub Copilot in VS Code. It reads `CLAUDE.md` and
-  `.claude/skills/` natively, so the working rules and `/github-flow` carry over. The
-  memory-sync and transcript-sync scripts in `ops-session-handoff` target Claude Code's
-  local store and are inert under Copilot; the PROGRESS/HISTORY reconcile still applies.
+- Working rules: `CLAUDE.md`; publishing commands: `.claude/skills/github-flow/`.
+  Claude Code-specific memory/transcript sync is not used in this Copilot handoff.
