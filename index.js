@@ -3,6 +3,7 @@ const modalCloseBtn = document.getElementById('modal-close-btn')
 const consentForm = document.getElementById('consent-form')
 const modalText = document.getElementById('modal-text')
 
+
 setTimeout(function(){
     modal.style.display = 'inline'
 }, 1500)
@@ -15,10 +16,12 @@ consentForm.addEventListener('submit', function(e){
     e.preventDefault()
     modalText.innerHTML = `<div class="modal-inner-loading">
     <img src="images/loading.svg" class="loading">
-    <p id="uploadText">
+    <p id="upload-text">
         Uploading your data to the dark web...
     </p>
 </div>`
-
-    console.log('form submitted')
+    const uploadText = document.getElementById('upload-text')
+setTimeout(function(){
+        uploadText.textContent = 'Making the sale...'
+    }, 1500)
 })
