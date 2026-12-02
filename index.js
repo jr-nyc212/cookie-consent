@@ -14,14 +14,14 @@ modalCloseBtn.addEventListener('click', function(){
 
 consentForm.addEventListener('submit', function(e){
     e.preventDefault()
-    modalText.innerHTML = `<div class="modal-inner-loading">
-    <img src="images/loading.svg" class="loading">
-    <p id="upload-text">
-        Uploading your data to the dark web...
-    </p>
-</div>`
-    const uploadText = document.getElementById('upload-text')
-setTimeout(function(){
-        uploadText.textContent = 'Making the sale...'
-    }, 1500)
+    modalText.innerHTML = 
+        `<div class="modal-inner-loading">
+            <img src="images/loading.svg" class="loading">
+            <p id="upload-text">
+                Uploading your data to the dark web...
+            </p>
+        </div>`
+    setTimeout(function(){
+        document.getElementById('upload-text').textContent = 'Making the sale...'
+        }, 1500)
 })
