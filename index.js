@@ -23,5 +23,13 @@ consentForm.addEventListener('submit', function(e){
         </div>`
     setTimeout(function(){
         document.getElementById('upload-text').textContent = 'Making the sale...'
+           setTimeout(function(){
+        document.getElementById('modal-inner').innerHTML = 
+        `<h2>Thanks you sucker! </h2>
+            <p>We just sold the rights to your eternal soul.</p>
+        <div class="idiot-gif">
+            <img src="images/pirate.gif">
+        </div>`
+    }, 1500)
         }, 1500)
 })
