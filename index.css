@@ -65,10 +65,13 @@ main{
 /* modal */
   
 .modal {
+    display: none;
     position: fixed;
-    inset: 0;
+    right: 0;
+    left: 0;
+    top: 0;
+    bottom: 0;
     margin: auto;
-    display: none;  
     height: 420px;
     width: 350px;
     border-radius: 5px;
@@ -150,4 +153,14 @@ input{
     height: 140px;
     line-height: 23px;
     margin-bottom: 0;
+}
+
+.idiot-gif{
+    width: 95%;
+    margin: 0 auto;
+}
+
+.idiot-gif img{
+    box-shadow: 1px 1px 3px #999;
+    border-radius: 5px;
 }
