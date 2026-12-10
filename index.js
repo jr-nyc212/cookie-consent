@@ -2,6 +2,9 @@ const modal = document.getElementById('modal')
 const modalCloseBtn = document.getElementById('modal-close-btn')
 const consentForm = document.getElementById('consent-form')
 const modalText = document.getElementById('modal-text')
+const declineBtn = document.getElementById('decline-btn')
+const modalChoiceBtn = document.getElementById('modal-choice-btns')
+
 
 setTimeout(function(){
     modal.style.display = 'inline'
@@ -9,6 +12,10 @@ setTimeout(function(){
 
 modalCloseBtn.addEventListener('click', function(){
     modal.style.display = 'none'
+})
+
+declineBtn.addEventListener('mouseenter', function(){
+    modalChoiceBtn.classList.toggle('reverse')
 })
 
 consentForm.addEventListener('submit', function(e){
