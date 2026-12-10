@@ -1,7 +1,7 @@
 # PROGRESS — Cookie Consent
 
-Updated: 2026-11-06 — Modal CSS shipped through issue #3 and PR #4.
-On main, synced with origin/main. Next: the modal JavaScript lesson.
+Updated: 2026-12-10 — M1 shipped and deployed to Netlify (issue #28).
+Project complete. Optional follow-up: the M2 accessibility pass.
 
 ## Start here
 
@@ -18,11 +18,11 @@ published lesson by lesson through GitHub issues and PRs.
 
 ## Roadmap
 
-- [>] M1 — Core: the modal behaves as in the scrim (positioned, timed, form, loading
+- [x] M1 — Core: the modal behaves as in the scrim (positioned, timed, form, loading
   state, close and choice buttons).
 - [ ] M2 — Accessibility and responsive pass: semantic headings, `alt` text, rem units,
   layout that works below 400px, contrast.
-- [ ] M3 — Polish: portfolio README (`/scrimba-readme`), Netlify deploy.
+- [x] M3 — Polish: portfolio README, Netlify deploy.
 
 ## Current milestone — M1 Core
 
@@ -36,12 +36,10 @@ state then a personalised message, and the close button becomes usable. Matches 
   title) — done
 - modal-css — fixed positioning, centred with `inset: 0` and auto margins,
   initially hidden with `display: none` — done
-- modal-js — `index.js` is empty. Reveal the modal after a delay, add the name/email form,
-  handle submit with a loading state then a thanks message, enable the close button,
-  accept/decline buttons — uphill (exact steps follow the scrim's lesson order)
+- modal-js — reveal after a delay, name/email form, submit with loading state then thanks
+  message, close button enabled, Decline hover swap — done
 
-**Next unit of work:** modal-js. Follow the next Scrimba lesson, starting with revealing
-the modal after a delay; use `/github-flow` to open its issue and branch.
+**Next unit of work:** none required. Optionally start M2 (accessibility pass).
 
 ## Standing items
 
